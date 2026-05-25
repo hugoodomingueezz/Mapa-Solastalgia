@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-7.8731, 42.3350] },
+      "properties": {
+        "nombre": "Incendio forestal en Ourense",
+        "provincia": "Ourense",
+        "fecha": "2025-07-18",
+        "superficie_ha": 230,
+        "intensidad": "alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-6.0000, 40.0000] },
+      "properties": {
+        "nombre": "Incendio forestal en Cáceres",
+        "provincia": "Cáceres",
+        "fecha": "2025-08-02",
+        "superficie_ha": 150,
+        "intensidad": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-5.9869, 37.3891] },
+      "properties": {
+        "nombre": "Incendio forestal en Sevilla",
+        "provincia": "Sevilla",
+        "fecha": "2025-07-10",
+        "superficie_ha": 90,
+        "intensidad": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-8.4150, 43.3623] },
+      "properties": {
+        "nombre": "Incendio forestal en A Coruña",
+        "provincia": "A Coruña",
+        "fecha": "2025-08-21",
+        "superficie_ha": 60,
+        "intensidad": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-3.7038, 40.4168] },
+      "properties": {
+        "nombre": "Incendio periurbano en Madrid",
+        "provincia": "Madrid",
+        "fecha": "2025-06-30",
+        "superficie_ha": 45,
+        "intensidad": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.3763, 39.4699] },
+      "properties": {
+        "nombre": "Incendio forestal en Valencia",
+        "provincia": "Valencia",
+        "fecha": "2025-07-25",
+        "superficie_ha": 120,
+        "intensidad": "alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-1.1300, 37.9922] },
+      "properties": {
+        "nombre": "Incendio forestal en Murcia",
+        "provincia": "Murcia",
+        "fecha": "2025-08-05",
+        "superficie_ha": 80,
+        "intensidad": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-4.4213, 36.7213] },
+      "properties": {
+        "nombre": "Incendio forestal en Málaga",
+        "provincia": "Málaga",
+        "fecha": "2025-07-29",
+        "superficie_ha": 140,
+        "intensidad": "alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-2.9240, 43.2627] },
+      "properties": {
+        "nombre": "Incendio forestal en Bizkaia",
+        "provincia": "Bizkaia",
+        "fecha": "2025-09-03",
+        "superficie_ha": 55,
+        "intensidad": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0.6210, 41.6184] },
+      "properties": {
+        "nombre": "Incendio forestal en Lleida",
+        "provincia": "Lleida",
+        "fecha": "2025-08-12",
+        "superficie_ha": 200,
+        "intensidad": "alta"
+      }
+    }
+  ]
+}
